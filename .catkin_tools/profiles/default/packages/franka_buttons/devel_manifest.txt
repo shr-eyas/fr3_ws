@@ -1,0 +1,5 @@
+franka_buttons
+/home/sophia/fr3_ws/devel/.private/franka_buttons/lib/python3/dist-packages/franka_buttons/__init__.py /home/sophia/fr3_ws/devel/lib/python3/dist-packages/franka_buttons/__init__.py
+/home/sophia/fr3_ws/devel/.private/franka_buttons/lib/pkgconfig/franka_buttons.pc /home/sophia/fr3_ws/devel/lib/pkgconfig/franka_buttons.pc
+/home/sophia/fr3_ws/devel/.private/franka_buttons/share/franka_buttons/cmake/franka_buttonsConfig-version.cmake /home/sophia/fr3_ws/devel/share/franka_buttons/cmake/franka_buttonsConfig-version.cmake
+/home/sophia/fr3_ws/devel/.private/franka_buttons/share/franka_buttons/cmake/franka_buttonsConfig.cmake /home/sophia/fr3_ws/devel/share/franka_buttons/cmake/franka_buttonsConfig.cmake

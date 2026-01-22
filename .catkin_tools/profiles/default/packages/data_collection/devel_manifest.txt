@@ -1,0 +1,7 @@
+data_collection
+/home/sophia/fr3_ws/devel/.private/data_collection/lib/data_collection/orchestrator.py /home/sophia/fr3_ws/devel/lib/data_collection/orchestrator.py
+/home/sophia/fr3_ws/devel/.private/data_collection/lib/data_collection/record_data.py /home/sophia/fr3_ws/devel/lib/data_collection/record_data.py
+/home/sophia/fr3_ws/devel/.private/data_collection/lib/data_collection/map_franka_hand.py /home/sophia/fr3_ws/devel/lib/data_collection/map_franka_hand.py
+/home/sophia/fr3_ws/devel/.private/data_collection/lib/pkgconfig/data_collection.pc /home/sophia/fr3_ws/devel/lib/pkgconfig/data_collection.pc
+/home/sophia/fr3_ws/devel/.private/data_collection/share/data_collection/cmake/data_collectionConfig.cmake /home/sophia/fr3_ws/devel/share/data_collection/cmake/data_collectionConfig.cmake
+/home/sophia/fr3_ws/devel/.private/data_collection/share/data_collection/cmake/data_collectionConfig-version.cmake /home/sophia/fr3_ws/devel/share/data_collection/cmake/data_collectionConfig-version.cmake

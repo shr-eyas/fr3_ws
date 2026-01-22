@@ -1,0 +1,6 @@
+franka_ros/franka_visualization
+/home/sophia/fr3_ws/devel/.private/franka_visualization/lib/franka_visualization/gripper_joint_state_publisher /home/sophia/fr3_ws/devel/lib/franka_visualization/gripper_joint_state_publisher
+/home/sophia/fr3_ws/devel/.private/franka_visualization/lib/franka_visualization/robot_joint_state_publisher /home/sophia/fr3_ws/devel/lib/franka_visualization/robot_joint_state_publisher
+/home/sophia/fr3_ws/devel/.private/franka_visualization/lib/pkgconfig/franka_visualization.pc /home/sophia/fr3_ws/devel/lib/pkgconfig/franka_visualization.pc
+/home/sophia/fr3_ws/devel/.private/franka_visualization/share/franka_visualization/cmake/franka_visualizationConfig.cmake /home/sophia/fr3_ws/devel/share/franka_visualization/cmake/franka_visualizationConfig.cmake
+/home/sophia/fr3_ws/devel/.private/franka_visualization/share/franka_visualization/cmake/franka_visualizationConfig-version.cmake /home/sophia/fr3_ws/devel/share/franka_visualization/cmake/franka_visualizationConfig-version.cmake

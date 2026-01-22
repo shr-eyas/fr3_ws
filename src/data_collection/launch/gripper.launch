@@ -1,0 +1,34 @@
+<launch>
+  <!-- Args -->
+  <arg name="robot_ip"     default="192.168.1.15"/>
+  <arg name="close_width"  default="0.018"/>
+  <arg name="open_width"   default="0.080"/>
+  <arg name="speed"        default="0.1"/>
+  <arg name="force"        default="40.0"/>
+  <arg name="debounce_ms"  default="120"/>
+
+  <arg name="left_ns"      default="/fr3_left/franka_gripper"/>
+  <arg name="right_ns"     default="/fr3_right/franka_gripper"/>
+  <arg name="circle_topic" default="/franka_buttons/circle"/>
+  <arg name="cross_topic"  default="/franka_buttons/cross"/>
+
+  <!-- Buttons reader (add respawn so it reconnects if websocket closes) -->
+  <include file="$(find franka_buttons)/launch/read_buttons.launch">
+    <arg name="robot_ip" value="$(arg robot_ip)"/>
+  </include>
+
+  <!-- Mapper node -->
+  <node pkg="data_collection" type="map_franka_hand.py" name="map_franka_hand"
+        output="screen" respawn="true" respawn_delay="1.0">
+    <param name="close_width"  value="$(arg close_width)"/>
+    <param name="open_width"   value="$(arg open_width)"/>
+    <param name="speed"        value="$(arg speed)"/>
+    <param name="force"        value="$(arg force)"/>
+    <param name="debounce_ms"  value="$(arg debounce_ms)"/>
+
+    <param name="left_ns"      value="$(arg left_ns)"/>
+    <param name="right_ns"     value="$(arg right_ns)"/>
+    <param name="circle_topic" value="$(arg circle_topic)"/>
+    <param name="cross_topic"  value="$(arg cross_topic)"/>
+  </node>
+</launch>

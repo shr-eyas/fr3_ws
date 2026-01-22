@@ -1,0 +1,34 @@
+<launch>
+  <group ns="fr3_left">
+    <arg name="arm_id" default="fr3_left"/>
+    <rosparam command="load"
+              file="$(find fr3_controllers)/config/fr3_controllers.yaml"
+              subst_value="true"/>
+  </group>
+  
+  <group ns="fr3_right">
+    <arg name="arm_id" default="fr3_right"/>
+    <rosparam command="load"
+              file="$(find fr3_controllers)/config/fr3_controllers.yaml"
+              subst_value="true"/>
+  </group>
+
+  <arg name="hz" default="30.0"/>
+  <arg name="out_dir" default="$(find data_collection)/data"/>
+  <arg name="tol_rad" default="0.00872665"/>  
+  <arg name="stable_ms" default="200"/>
+
+  <node pkg="data_collection" type="orchestrator.py" name="orchestrator" output="screen">
+    <param name="hz" value="$(arg hz)"/>
+    <param name="out_dir" value="$(arg out_dir)"/>
+
+    <param name="left_ns" value="/fr3_left"/>
+    <param name="right_ns" value="/fr3_right"/>
+    <param name="left_teleop" value="grav_comp"/>
+    <param name="right_teleop" value="mirror_impedance"/>
+    <param name="home_ctrl" value="move_to_start_controller"/>
+
+    <param name="tol_rad" value="$(arg tol_rad)"/>
+    <param name="stable_ms" value="$(arg stable_ms)"/>
+  </node>
+</launch>

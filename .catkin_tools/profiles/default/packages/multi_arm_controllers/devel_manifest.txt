@@ -1,0 +1,5 @@
+multi_arm_controllers
+/home/sophia/fr3_ws/devel/.private/multi_arm_controllers/lib/libmulti_arm_controllers.so /home/sophia/fr3_ws/devel/lib/libmulti_arm_controllers.so
+/home/sophia/fr3_ws/devel/.private/multi_arm_controllers/lib/pkgconfig/multi_arm_controllers.pc /home/sophia/fr3_ws/devel/lib/pkgconfig/multi_arm_controllers.pc
+/home/sophia/fr3_ws/devel/.private/multi_arm_controllers/share/multi_arm_controllers/cmake/multi_arm_controllersConfig-version.cmake /home/sophia/fr3_ws/devel/share/multi_arm_controllers/cmake/multi_arm_controllersConfig-version.cmake
+/home/sophia/fr3_ws/devel/.private/multi_arm_controllers/share/multi_arm_controllers/cmake/multi_arm_controllersConfig.cmake /home/sophia/fr3_ws/devel/share/multi_arm_controllers/cmake/multi_arm_controllersConfig.cmake

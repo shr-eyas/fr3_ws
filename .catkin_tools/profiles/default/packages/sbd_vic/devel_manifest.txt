@@ -1,0 +1,8 @@
+sbd_vic
+/home/sophia/fr3_ws/devel/.private/sbd_vic/lib/sbd_vic/main.py /home/sophia/fr3_ws/devel/lib/sbd_vic/main.py
+/home/sophia/fr3_ws/devel/.private/sbd_vic/lib/sbd_vic/test_trajectory.py /home/sophia/fr3_ws/devel/lib/sbd_vic/test_trajectory.py
+/home/sophia/fr3_ws/devel/.private/sbd_vic/lib/sbd_vic/test_constant_schedule.py /home/sophia/fr3_ws/devel/lib/sbd_vic/test_constant_schedule.py
+/home/sophia/fr3_ws/devel/.private/sbd_vic/lib/sbd_vic/test_trajectory_with_gripper.py /home/sophia/fr3_ws/devel/lib/sbd_vic/test_trajectory_with_gripper.py
+/home/sophia/fr3_ws/devel/.private/sbd_vic/lib/pkgconfig/sbd_vic.pc /home/sophia/fr3_ws/devel/lib/pkgconfig/sbd_vic.pc
+/home/sophia/fr3_ws/devel/.private/sbd_vic/share/sbd_vic/cmake/sbd_vicConfig-version.cmake /home/sophia/fr3_ws/devel/share/sbd_vic/cmake/sbd_vicConfig-version.cmake
+/home/sophia/fr3_ws/devel/.private/sbd_vic/share/sbd_vic/cmake/sbd_vicConfig.cmake /home/sophia/fr3_ws/devel/share/sbd_vic/cmake/sbd_vicConfig.cmake
